@@ -1,0 +1,6 @@
+{
+  "name": "AI Magic Paint",
+  "description": "An interactive digital coloring book and painting canvas with custom brushes, sound effects, particles, and AI-powered drawing and coloring capabilities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
